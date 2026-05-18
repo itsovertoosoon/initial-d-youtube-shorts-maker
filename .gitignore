@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+
+# Video files — don't accidentally commit source/output footage
+*.mp4
+*.mkv
+*.mov
+*.avi
+
+# clips.csv is a template — copy and rename it with your own paths
+# clips.local.csv
