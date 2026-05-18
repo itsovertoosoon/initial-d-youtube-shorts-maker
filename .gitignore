@@ -10,3 +10,6 @@ __pycache__/
 
 # clips.csv is a template — copy and rename it with your own paths
 # clips.local.csv
+
+# Logo and other local assets (not committed — export from source PSD)
+assets/
